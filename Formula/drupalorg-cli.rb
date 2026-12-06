@@ -1,9 +1,9 @@
 class DrupalorgCli < Formula
   desc "CLI tool for interacting with Drupal.org"
   homepage "https://github.com/mglaman/drupalorg-cli"
-  url "https://github.com/mglaman/drupalorg-cli/releases/download/0.16.0/drupalorg.phar"
-  version "0.16.0"
-  sha256 "1f0b5bd0ddf4e00ba0648ca5a48eb86ea364b7d030ce255de37ef9b9c69625b1"
+  url "https://github.com/mglaman/drupalorg-cli/releases/download/0.16.3/drupalorg.phar"
+  version "0.16.3"
+  sha256 "3120ff7a044ca1c2c081957738e893346ab42243d3edf080069f17440effcf12"
   license "MIT"
 
   depends_on "php"
